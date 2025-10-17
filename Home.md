@@ -1,1 +1,1 @@
-Welcome to the trendsurf wiki!
+Tutorial: Polynomial Regression with Least Squares
