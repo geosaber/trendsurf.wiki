@@ -1,5 +1,3 @@
-# **Tutorial: Polynomial Regression with Least Squares**
-
 ## **1. Understanding Polynomial Regression**
 
 ### **What is Polynomial Regression?**
